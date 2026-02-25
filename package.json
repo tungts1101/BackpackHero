@@ -1,0 +1,20 @@
+{
+  "name": "weapon-hero",
+  "version": "1.0.0",
+  "description": "Weapon Hero - A three.js game template",
+  "main": "game.js",
+  "scripts": {
+    "start": "live-server",
+    "dev": "live-server --port=8000"
+  },
+  "keywords": [
+    "game",
+    "three.js",
+    "3d"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
